@@ -13,15 +13,20 @@ Database Choice: Selected PostgreSQL due to its strict relational integrity cons
 1. **Production Authentication:** Instead of using editable URL query parameters like ?teacherId=123, implement secure server-side authentication with HTTP-only cookies, since encrypted query parameters can still be leaked, reused, or manipulated and should not be trusted for authentication.
 2. **Automated Testing Script:** Would improve the system by adding automated integration and access-control tests using Selenium to verify course visibility, lesson permissions, and frontend routes behave correctly after every change.
 
+[Homepage Screenshot]
 ![Homepage Screenshot](./pic/main.png)
 
+[Courses Screenshot]
 ![Courses Screenshot](./pic/all_courses.png)
 
+[Details Screenshot]
 ![Details Screenshot](./pic/course_detail.png)
 
+[Lesson Screenshot]
 ![Lesson Screenshot](./pic/lesson.png)
 
+[Payment Required Screenshot]
 ![Payment Required Screenshot](./pic/payment_required.png)
 
-[Optional]
+[Optional Q&A Screenshot]
 ![Q&A Screenshot](./pic/qna.png)
